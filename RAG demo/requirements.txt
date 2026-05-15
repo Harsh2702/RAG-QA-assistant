@@ -8,5 +8,4 @@ faiss-cpu
 chromadb
 langchain-groq
 python-dotenv
-#numpy==1.26.4
-#tf-keras
+requests

@@ -1,0 +1,5 @@
+.env
+__pycache__/
+*.pyc
+RAG demo/data/chroma.sqlite3
+RAG demo/data/[0-9a-f]*-[0-9a-f]*-[0-9a-f]*-[0-9a-f]*-[0-9a-f]*/
